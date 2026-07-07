@@ -1,0 +1,21 @@
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pillow
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org matplotlib
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pandas
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org customtkinter
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org openpyxl
+pip install --trusted-host pypi.org --trusted-host pypi.python.org --trusted-host files.pythonhosted.org mysql-connector-python
+pip install --trusted-host pypi.org --trusted-host pypi.python.org/simple/ --trusted-host pypi.python.org --trusted-host files.pythonhosted.org pyinstaller
+
+
+pip install pillow
+pip install matplotlib
+pip install pandas
+pip install customtkinter
+pip install openpyxl
+pip install mysql-connector-python
+pip install pyinstaller
+
+--command to import file
+source /path
+
+pyinstaller -w --onefile --icon=logo.ico main.py

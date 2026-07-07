@@ -1,0 +1,27 @@
+2024-07-18 15:05:52,510 root ERROR 1130 (HY000): Host 'DESKTOP-0BCCOU4' is not allowed to connect to this MySQL server
+Traceback (most recent call last):
+  File "mysql\connector\connection_cext.py", line 323, in _open_connection
+_mysql_connector.MySQLInterfaceError: Host 'DESKTOP-0BCCOU4' is not allowed to connect to this MySQL server
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "AdminLogin.py", line 28, in validate
+  File "mysql\connector\pooling.py", line 322, in connect
+  File "mysql\connector\connection_cext.py", line 140, in __init__
+  File "mysql\connector\abstracts.py", line 1363, in connect
+  File "mysql\connector\connection_cext.py", line 328, in _open_connection
+mysql.connector.errors.DatabaseError: 1130 (HY000): Host 'DESKTOP-0BCCOU4' is not allowed to connect to this MySQL server
+2024-07-18 15:18:19,786 root ERROR 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IDENTIFIED BY "manager" WITH GRANT OPTION' at line 1
+Traceback (most recent call last):
+  File "mysql\connector\connection_cext.py", line 661, in cmd_query
+_mysql_connector.MySQLInterfaceError: You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IDENTIFIED BY "manager" WITH GRANT OPTION' at line 1
+
+The above exception was the direct cause of the following exception:
+
+Traceback (most recent call last):
+  File "AdminDashboard.py", line 1041, in submit
+  File "mysql\connector\cursor_cext.py", line 374, in execute
+  File "mysql\connector\opentelemetry\context_propagation.py", line 74, in wrapper
+  File "mysql\connector\connection_cext.py", line 669, in cmd_query
+mysql.connector.errors.ProgrammingError: 1064 (42000): You have an error in your SQL syntax; check the manual that corresponds to your MySQL server version for the right syntax to use near 'IDENTIFIED BY "manager" WITH GRANT OPTION' at line 1
